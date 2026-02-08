@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kimu</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="music/until-i-found-you.mp3" type="audio/mpeg">
+</audio>
+
+<section class="page center">
+  <h1 class="title">Love Countdown</h1>
+  <div class="counter" id="likeCounter"></div>
+  <div class="counter" id="usCounter"></div>
+</section>
+
+<section class="page">
+  <h2>The Questions</h2>
+
+  <div class="question">
+    <p>THE DAY WE BECAME US</p>
+    <input id="q1">
+  </div>
+
+  <div class="question">
+    <p>Where we had our first kiss</p>
+    <input id="q2">
+  </div>
+
+  <div class="question">
+    <p>The day I started liking you</p>
+    <input id="q3">
+  </div>
+
+  <div class="question">
+    <p>How much do I love you?</p>
+    <input id="q4">
+  </div>
+
+  <button onclick="checkAnswers()">Continue</button>
+</section>
+
+<section class="page hidden" id="gallery">
+  <h2>Us</h2>
+
+  <div class="grid">
+    <div class="photo"><img src="images/us1.jpg"><span>me with the most beautiful girl in the world</span></div>
+    <div class="photo"><img src="images/us2.jpg"><span>us, without trying</span></div>
+    <div class="photo"><img src="images/us3.jpg"><span>where i felt home</span></div>
+    <div class="photo"><img src="images/us4.jpg"><span>my favorite memory</span></div>
+    <div class="photo"><img src="images/us5.jpg"><span>your smile, always</span></div>
+    <div class="photo"><img src="images/us6.jpg"><span>soft moments</span></div>
+    <div class="photo"><img src="images/us7.jpg"><span>you & me</span></div>
+    <div class="photo"><img src="images/us8.jpg"><span>everything i love</span></div>
+    <div class="photo"><img src="images/us9.jpg"><span>us being us</span></div>
+    <div class="photo"><img src="images/us10.jpg"><span>forever energy</span></div>
+  </div>
+</section>
+
+<section class="page hidden">
+  <h2>Us, Moving</h2>
+  <video controls loop muted>
+    <source src="videos/us.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section class="page hidden" id="essay">
+  <h2>For You</h2>
+  <pre class="letter">
+Kimu my love my heart my whole world 😍
+I don’t even know where 2 start cuz every time I think of u my chest feels full n my heart beats crazy 💫
+ur eyes they got this magic that makes me forget everything else...
+[PASTE YOUR FULL ESSAY HERE EXACTLY]
+  </pre>
+</section>
+
+<section class="page hidden">
+  <h2>Will you be my Valentine?</h2>
+  <div class="valentine">
+    <button id="yes">YES 💖</button>
+    <button id="no">NO</button>
+  </div>
+  <div class="hidden final" id="finalMsg">
+    I knew it was always you.
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
